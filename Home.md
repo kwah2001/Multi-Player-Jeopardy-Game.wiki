@@ -1,5 +1,5 @@
 ### Introduction
-Group Members:
-Kwassi Cardines - 816033924
-Tamika Andrews - 816939421
+Group Members:<br>
+Kwassi Cardines - 816033924<br>
+Tamika Andrews - 816939421<br>
 Tamika Andrews - 816939421
